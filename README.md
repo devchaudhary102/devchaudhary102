@@ -1,16 +1,73 @@
-## Hi there 👋
+# 👋 Hi, I'm Dev Chaudhary  
 
-<!--
-**devchaudhary102/devchaudhary102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year Computer Science Engineering Student  
+💻 MERN Stack Developer | AI Enthusiast  
+🚀 Passionate about building scalable web apps and solving real-world problems  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me  
+- 🔭 Currently working on **AI-powered web applications**  
+- 🌱 Learning **System Design & Advanced DSA**  
+- 💡 Interested in **Full Stack Development & AI Integration**  
+- ⚡ Strong focus on writing clean, efficient, and scalable code  
+
+---
+
+## 🛠 Tech Stack  
+
+**Frontend:**  
+- React.js  
+- HTML, CSS, JavaScript  
+
+**Backend:**  
+- Node.js  
+- Express.js  
+
+**Database:**  
+- MongoDB  
+
+**Tools & Others:**  
+- Git & GitHub  
+- REST APIs  
+- Postman  
+
+---
+
+## 🚀 Projects  
+
+### 🔹 CVForge AI  
+> AI-powered ATS Resume Optimization Platform  
+- Analyzes resumes against job descriptions  
+- Provides ATS match score, keyword gaps & suggestions  
+- Built using **MERN Stack + AI APIs**  
+
+🔗 https://github.com/devchaudhary102/CVForgeAI-Frontend  
+🔗 https://github.com/devchaudhary102/CVForgeAI-Backend  
+
+---
+
+### 🔹 MediVault  
+> Secure medical record management system  
+- Store and manage patient records securely  
+- Focus on data privacy and accessibility  
+- Built using **MERN Stack**  
+
+---
+
+## 📊 Coding Profile  
+- 💻 Solved **500+ DSA problems**  
+- 🧠 LeetCode Rating: **1492**  
+
+---
+
+## 📫 Connect With Me  
+- 💼 LinkedIn: [Add your link]  
+- 📧 Email: [Add your email]  
+
+---
+
+## ⚡ Fun Fact  
+I spend more time debugging than coding… but that’s where the real learning happens 😄  
+
+---
