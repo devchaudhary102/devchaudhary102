@@ -62,8 +62,8 @@
 ---
 
 ## 📫 Connect With Me  
-- 💼 LinkedIn: [Add your link]  
-- 📧 Email: [Add your email]  
+- 💼 LinkedIn: https://www.linkedin.com/in/dev-chaudhary-73b109292/
+- 📧 Email: devc37440@gmail.com
 
 ---
 
